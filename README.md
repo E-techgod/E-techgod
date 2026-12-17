@@ -24,7 +24,7 @@ Navora is in development. The current workflow runs offline with mocked models, 
 
 **Offline validation (Dec 17, 2026):** 2,982 tests passed · 96.15% line and branch coverage · Linux CI passed. Both reproducible offline demos and 17 gate scenarios passed. [Validation report, including known limitations](https://github.com/Prokalo/Navora/blob/main/docs/architecture/SPEC-002.10-CLOSEOUT.md).
 
-[![Intelligence, orchestrated. Explore Navora.](assets/profile-hero.png)](https://github.com/Prokalo/Navora)
+[![Intelligence, orchestrated. Explore Navora.](assets/navora-banner.svg)](https://github.com/Prokalo/Navora)
 
 [Explore Navora's architecture and current progress](https://github.com/Prokalo/Navora)
 

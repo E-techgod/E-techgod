@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="156" viewBox="0 0 800 156" role="img" aria-labelledby="title">
+  <title id="title">Intelligence, orchestrated. Explore Navora.</title>
+  <style>
+    /* Prokalo Brand Identity v1.0, tokens/colors.json. */
+    .type { fill: #080C0B; }
+    .divider { stroke: #5E5E5E; stroke-opacity: .56; }
+    .spray { opacity: .95; }
+    .mist { opacity: .32; }
+
+    @media (prefers-color-scheme: dark) {
+      .type { fill: #F3F5F2; }
+      .divider { stroke: #B8B8B8; stroke-opacity: .56; }
+      .spray { opacity: .92; }
+      .mist { opacity: .48; }
+    }
+  </style>
+
+  <defs>
+    <path id="swoosh" d="M581 127c30-11 53-27 85-39 27-11 50-27 66-48 13-14 30-20 50-19-10 9-21 21-30 33-21 29-46 48-80 59-26 9-58 16-91 14Z"/>
+    <linearGradient id="paint" x1="0" y1="100%" x2="100%" y2="0">
+      <stop stop-color="#00BFA5" stop-opacity="0"/>
+      <stop offset=".37" stop-color="#00BFA5" stop-opacity=".45"/>
+      <stop offset=".55" stop-color="#36F5A2"/>
+      <stop offset=".82" stop-color="#C4FF70"/>
+      <stop offset="1" stop-color="#C4FF70" stop-opacity=".14"/>
+    </linearGradient>
+    <filter id="soften" x="-15%" y="-35%" width="130%" height="170%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="stipple" x="-15%" y="-35%" width="130%" height="170%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="edge"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="3" seed="17" result="noise"/>
+      <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.2 2.2 2.2 0 -2.9" result="grain"/>
+      <feComposite in="edge" in2="grain" operator="in"/>
+    </filter>
+  </defs>
+
+  <use href="#swoosh" class="mist" fill="url(#paint)" filter="url(#soften)"/>
+  <use href="#swoosh" class="spray" fill="url(#paint)" filter="url(#stipple)"/>
+
+  <line class="divider" x1="433" y1="50" x2="433" y2="106" stroke-width="1.5"/>
+  <g class="type" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif">
+    <text x="24" y="67" font-size="54" font-weight="800" letter-spacing="-1.5">Intelligence,</text>
+    <text x="477" y="89" font-size="33">Explore <tspan font-weight="750">Navora</tspan></text>
+  </g>
+  <text class="type" x="24" y="124" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="56" letter-spacing="-.5">orchestrated.</text>
+</svg>
