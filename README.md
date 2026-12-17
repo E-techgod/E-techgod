@@ -1,18 +1,12 @@
-<div align="center">
-
-[![AI you can inspect. Explore Navora.](assets/profile-hero.png)](https://github.com/Prokalo/Navora)
-
 # Elias Arellano Campos
 
 **Applied AI Engineer · Founder of Prokalo**
 
 *I build AI systems that show their work.*
 
-[Portfolio](https://eliasarellano.dev) · [LinkedIn](https://linkedin.com/in/eliasarellanocampos) · [Email](mailto:elias.arellano.campos@gmail.com)
-
-</div>
-
 I build AI systems for work people need to verify, from software agents that record their decisions to insurance reports that keep scoring deterministic. At Prokalo, I turn those ideas into tools for engineering and insurance teams.
+
+[Portfolio](https://eliasarellano.dev) · [LinkedIn](https://linkedin.com/in/eliasarellanocampos) · [Email](mailto:elias.arellano.campos@gmail.com)
 
 | **0.9924 AUC** | **97.1% F1** | **0.39 → 0.58** |
 |:---:|:---:|:---:|
@@ -21,6 +15,8 @@ I build AI systems for work people need to verify, from software agents that rec
 ## Featured build
 
 ### Navora · an inspectable software factory in development
+
+[![AI you can inspect. Explore Navora.](assets/profile-hero.png)](https://github.com/Prokalo/Navora)
 
 I'm building Navora to coordinate AI agents across a software engineering workflow. The current foundation includes typed agent handoffs, human approval gates, and an append-only event log for replaying runs.
 
