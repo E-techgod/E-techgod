@@ -2,7 +2,7 @@
 
 **Applied AI Engineer · Founder of Prokalo**
 
-*I build AI systems that show their work.*
+*AI engineering, beyond the model.*
 
 At Prokalo, I build AI systems for engineering and insurance teams that need to verify decisions, manage risk, and automate work without giving up control. My focus is reliable agent workflows, retrieval, and evaluation.
 
@@ -16,13 +16,15 @@ Open to full-time AI/ML engineering and data science roles in Austin or remote.
 
 ## Featured build
 
-### Navora · an inspectable software factory in development
-
-[![AI you can inspect. Explore Navora.](assets/profile-hero.png)](https://github.com/Prokalo/Navora)
+### Navora · Agentic Software Factory
 
 I'm building Navora to coordinate AI agents across the software engineering lifecycle, with the goal of making automated engineering work reviewable, recoverable, and accountable to a human owner.
 
+Navora is in development. The current workflow runs offline with mocked models, transport and delivery. Live providers and production delivery are not yet validated.
+
 **Offline validation (Dec 17, 2026):** 2,982 tests passed · 96.15% line and branch coverage · Linux CI passed. Both reproducible offline demos and 17 gate scenarios passed. [Validation report, including known limitations](https://github.com/Prokalo/Navora/blob/main/docs/architecture/SPEC-002.10-CLOSEOUT.md).
+
+[![Intelligence, orchestrated. Explore Navora.](assets/profile-hero.png)](https://github.com/Prokalo/Navora)
 
 [Explore Navora's architecture and current progress](https://github.com/Prokalo/Navora)
 
@@ -34,8 +36,6 @@ I'm building Navora to coordinate AI agents across the software engineering life
 - **Approval.** The workflow records human decisions at approval gates.
 - **Replay and recovery.** An append-only event ledger and durable checkpoints restore execution state after interruptions; uncertain effects pause rather than being blindly retried.
 - **Evaluation.** Offline trajectory and regression tests check recorded behavior, with efficiency and cost metrics derived from the ledger.
-
-The current workflow runs offline with mocked models, transport and delivery. Live providers and production delivery are not yet validated.
 
 Reproduce the graph demo locally (Python 3.14+ and `uv`):
 
