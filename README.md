@@ -66,7 +66,7 @@ uv run python -m navora.graph.demo
 
 ## Machine learning work
 
-- **[EEG Seizure Detection](https://github.com/ZAYNKD40/DataScience_Seizure_Project)** is a team project from a datathon with UH's HEP. The team compared CNN, CNN+LSTM, CNN+GRU, and TCN models on 23-channel pediatric EEG (CHB-MIT) using a patient-level split. With a ~0.23% positive class, it reached **F1 0.8537 and AUC 0.9924**, using weighted loss, threshold tuning, and gradient clipping, with saliency maps for per-patient error analysis.
+- **[EEG Seizure Detection](https://github.com/ZAYNKD40/DataScience_Seizure_Project)** is a team project from a datathon with UH's HEP. The team compared CNN, CNN+LSTM, CNN+GRU, and TCN models on 23-channel pediatric EEG (CHB-MIT), training on seizure-positive patients and scaling from 1 to 4 patients under compute limits, with recording-level splits within those patients. With a ~0.23% positive class, it reached **F1 0.8537 and AUC 0.9924**, using weighted loss, threshold tuning, and gradient clipping, with saliency maps for per-patient error analysis.
 - **[Explainable Fraud Detection](https://github.com/E-techgod/fraud-detection-ml)** pairs a Random Forest with SHAP to explain predictions. On a 27,054-sample holdout from a rebalanced dataset (2,053 fraud cases), it reached **97.1% F1, 98.2% recall, 96.0% precision, and 0.999 ROC-AUC**. Precision may be lower at real-world fraud prevalence.
 - **[Amazon Review Semantic Search](https://github.com/E-techgod/amazon_search_engine)** improved average precision from **0.39 to 0.58** over a Boolean baseline across five test queries on 210,000+ reviews, with SBERT retrieval behind a Flask API.
 
