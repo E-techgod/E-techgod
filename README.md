@@ -49,14 +49,14 @@ uv run python -m navora.graph.demo
 
 ## Recent projects
 
-- **Quirón Shield Survey** is a Next.js insurance assessment app deployed to production on Vercel for Quirón. It automates the generation of a personalized web report and downloadable PDF from 20 answers, with three ranked priorities. Deterministic rules own the scoring; AI explains the results, with validated output and a template fallback.
+- **Insurance Needs Assessment** is a Next.js app deployed to production on Vercel for a major Mexican insurance brokerage (confidential client). It automates the generation of a personalized web report and downloadable PDF from 20 answers, with three ranked priorities. Deterministic rules own the scoring; AI explains the results, with validated output and a template fallback.
 - **[Quirón OS](https://github.com/Prokalo/quiron-os)** is the early foundation for an insurance operations platform. Its TypeScript workspace enforces boundaries between business modules and validates a shared event format.
 - **[M5 Demand Forecasting](https://github.com/E-techgod/forecasting-m5)** benchmarks three demand forecasting baselines on Walmart's M5 dataset using a held-out 28-day window.
 - **[Document Chunker](https://github.com/E-techgod/document-chunker)** reconstructs headings, lists, and tables from PDFs, then compares chunking strategies and validates their output before downstream retrieval.
 
 <details>
 
-<summary>How does the Shield Survey use AI?</summary>
+<summary>How does the assessment app use AI?</summary>
 
 1. The rules engine scores the answers and ranks the three priorities.
 2. The model receives the computed results and drafts an executive summary and short explanations for each priority.
